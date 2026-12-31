@@ -177,30 +177,30 @@ Join the official MyMiniCNC Discord server to:
 
 **[https://myminicnc.it](https://myminicnc.it)**
 
-##CHANGELOG
+## CHANGELOG
 
--Redesigned CNC control interface.
--Individual axis zeroing buttons and vertical Zero All button.
--Jog increments: 0.01, 0.1, 1, 10 and 100.
--Improved HOME, UNLOCK, HOLD and PLAY controls.
--Dedicated yellow CNC soft reset button.
--Direct G-code file loading from the control screen.
--Improved alarm messages and machining diagnostics.
--Dual SD File Manager
--Local pendant and remote FluidNC microSD management.
--Browse, copy, move, rename and delete files.
--Direct G-code selection from either SD card.
--Save and transfer MiniCAM-generated toolpaths.
--Improved compatibility with FluidNC 4.1.1.
--SmartCheck Diagnostics
--Graphical GPIO configuration overview.
--Organized axis, spindle, probe and limit switch sections.
--Real-time status of reported probe and limit inputs.
--Improved error and alarm reporting.
--Digital Twin & MiniCAM
--Improved G-code preview and simulation.
--Enhanced compatibility with Fusion 360 and FlatCAM toolpaths.
--Support for G-code preview and transfer up to 512 KiB.
+- Redesigned CNC control interface.
+- Individual axis zeroing buttons and vertical Zero All button.
+- Jog increments: 0.01, 0.1, 1, 10 and 100.
+- Improved HOME, UNLOCK, HOLD and PLAY controls.
+- Dedicated yellow CNC soft reset button.
+- Direct G-code file loading from the control screen.
+- Improved alarm messages and machining diagnostics.
+- Dual SD File Manager
+- Local pendant and remote FluidNC microSD management.
+- Browse, copy, move, rename and delete files.
+- Direct G-code selection from either SD card.
+- Save and transfer MiniCAM-generated toolpaths.
+- Improved compatibility with FluidNC 4.1.1.
+- SmartCheck Diagnostics
+- Graphical GPIO configuration overview.
+- Organized axis, spindle, probe and limit switch sections.
+- Real-time status of reported probe and limit inputs.
+- Improved error and alarm reporting.
+- Digital Twin & MiniCAM
+- Improved G-code preview and simulation.
+- Enhanced compatibility with Fusion 360 and FlatCAM toolpaths.
+- Support for G-code preview and transfer up to 512 KiB.
 ---
 
 Developed by MyMiniCNC for the FluidNC community.
