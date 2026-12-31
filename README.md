@@ -6,7 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Join%20our%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/A4Mjbaq4F)
 [![Firmware](https://img.shields.io/badge/Firmware-Releases-green?style=for-the-badge)](https://github.com/Swisusto/MyMiniCNC_TouchControl/releases)
 
-![MyMiniCNC Touch Control](https://myminicnc.it/assets/touch-control/home.webp)
+![MyMiniCNC Touch Control v1.1.0-rc.4 — CNC control screen](assets/touch-control-v1.1.0-rc.4.png)
 
 ## Overview
 
@@ -28,8 +28,6 @@ More than a traditional CNC pendant, it combines machine control, integrated CAM
 - Spindle, laser and hybrid machine profiles
 
 ## CNC Machine Control
-
-![CNC Machine Control](https://myminicnc.it/assets/touch-control/control.webp)
 
 - Real-time machine status
 - Machine and work coordinates
